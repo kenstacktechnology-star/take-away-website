@@ -1,33 +1,55 @@
 function About() {
-return ( <section
-   id="about"
-   className="py-16 bg-red-950 text-white text-center font-serif"
- > <h2 className="text-5xl font-bold text-yellow-400 tracking-widest">
-About Us </h2>
+return (
+<div
+id="about"
+className="min-h-screen bg-red-950 text-white py-16 px-8"
+style={{ fontFamily: "Times New Roman, serif" }}
+> <h1 className="text-5xl font-bold text-center text-yellow-400">
+About Us </h1>
 
-
-  <p className="max-w-4xl mx-auto mt-8 text-xl leading-8 text-gray-300 px-6">
-    Welcome to TAKE AWAY, your destination for authentic
-    Malaysian and Singaporean flavors in Madurai.
-
-    We are passionate about serving delicious food prepared
-    with fresh ingredients, traditional recipes, and a touch
-    of homemade care.
-
-    From flavorful fried rice and noodles to signature
-    Malaysian specials and frozen snacks, every dish is
-    crafted to give you a memorable dining experience.
-
-    Our mission is simple — great taste, quality food,
-    and excellent service at affordable prices.
+  <p className="text-center text-xl text-gray-300 mt-8 max-w-4xl mx-auto leading-8">
+    Take Away Restaurant brings the authentic taste of
+    Malaysia and Singapore to Madurai. We are dedicated
+    to providing our customers with delicious meals,
+    exceptional service, and a memorable dining
+    experience. Every dish is prepared using fresh
+    ingredients and traditional recipes to ensure the
+    highest quality and authentic flavor.
   </p>
 
-  <div className="mt-10">
-    <p className="text-yellow-400 text-2xl font-bold">
-      Taste • Quality • Tradition
-    </p>
-  </div>
-</section>
+  <section className="mt-20">
+    <h2 className="text-4xl font-bold text-center text-yellow-400">
+      Customer Reviews
+    </h2>
+
+    <div className="grid md:grid-cols-3 gap-6 mt-10">
+      <div className="bg-red-800 p-6 rounded-xl shadow-lg hover:scale-105 transition duration-300">
+        <p className="text-2xl">⭐⭐⭐⭐⭐</p>
+        <p className="mt-4">
+          Amazing food and excellent service. Highly
+          recommended!
+        </p>
+      </div>
+
+      <div className="bg-red-800 p-6 rounded-xl shadow-lg hover:scale-105 transition duration-300">
+        <p className="text-2xl">⭐⭐⭐⭐⭐</p>
+        <p className="mt-4">
+          Best Malaysian dishes in Madurai. Loved the
+          taste and quality.
+        </p>
+      </div>
+
+      <div className="bg-red-800 p-6 rounded-xl shadow-lg hover:scale-105 transition duration-300">
+        <p className="text-2xl">⭐⭐⭐⭐⭐</p>
+        <p className="mt-4">
+          Great ambience, fresh food, and friendly
+          staff.
+        </p>
+      </div>
+    </div>
+  </section>
+</div>
+
 );
 }
 
