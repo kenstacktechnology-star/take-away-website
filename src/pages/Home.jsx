@@ -67,6 +67,22 @@ return ( <div className="min-h-screen bg-red-950 text-white font-serif">
       Authentic Taste • Fresh Ingredients • Unforgettable Experience
     </p>
   </section>
+  {/* Special Offer Banner */}
+<section className="py-10 px-4">
+  <h2 className="text-4xl font-bold text-center text-yellow-400 mb-6">
+    🎉 Today's Special Offer
+  </h2>
+
+  <div className="flex justify-center">
+    <img
+      src="/biryani.jpg"
+      alt="Special Offer"
+      className="w-80 md:w-[450px] rounded-2xl shadow-2xl border-4 border-yellow-500"
+    />
+  </div>
+</section>
+  
+  
 
   {/* Why Choose Us */}
   <section className="py-16 px-8 text-center">

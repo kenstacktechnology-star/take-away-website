@@ -62,6 +62,7 @@ Our Menu </h1>
           {food.name}
         </h2>
 
+
         <p className="mt-2 text-lg">
           ₹{food.price}
         </p>
