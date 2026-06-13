@@ -125,6 +125,7 @@ return ( <div className="min-h-screen bg-red-950 text-white font-serif">
     </div>
   </section>
 
+
   {/* Restaurant Stats */}
   <section className="py-16 bg-black/20">
     <div className="grid grid-cols-3 gap-6 text-center">
